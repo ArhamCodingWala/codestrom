@@ -1,0 +1,729 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="CHASMA - Smart Water Monitoring and Community Water Information Platform">
+
+    <meta name="theme-color" content="#F4F9FC">
+
+    <title>CHASMA | Smart Water Monitoring</title>
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- LUCIDE ICONS -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+
+    <!-- =================================
+         NAVBAR
+    ================================== -->
+
+    <header class="site-header">
+
+        <nav class="navbar container">
+
+            <!-- BRAND LOGO -->
+
+            <a href="#home" class="brand" aria-label="CHASMA Home">
+
+                <span class="brand-icon">
+                    <i data-lucide="droplets"></i>
+                </span>
+
+                <span class="brand-name">
+                    CHASMA<span>.</span>
+                </span>
+
+            </a>
+
+
+            <!-- NAVIGATION -->
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home" class="nav-link active">Home</a>
+
+                <a href="#status" class="nav-link">Water Status</a>
+
+                <a href="#areas" class="nav-link">Areas</a>
+
+                <a href="#about" class="nav-link">About Us</a>
+
+
+                <button
+                    type="button"
+                    class="nav-mobile-button"
+                    id="mobileReportButton">
+
+                    <i data-lucide="alert-circle"></i>
+                    Report an Issue
+
+                </button>
+
+            </div>
+
+
+            <!-- NAV ACTIONS -->
+
+            <div class="nav-actions">
+
+                <button
+                    type="button"
+                    class="nav-cta"
+                    id="reportButton">
+
+                    <i data-lucide="alert-circle"></i>
+
+                    Report an Issue
+
+                    <i data-lucide="arrow-up-right"></i>
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+
+                    <i data-lucide="menu"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =================================
+         MAIN CONTENT
+    ================================== -->
+
+    <main>
+
+        <!-- =================================
+             HERO SECTION
+        ================================== -->
+
+        <section class="hero" id="home">
+
+            <div class="container hero-container">
+
+                <!-- LEFT CONTENT -->
+
+                <div class="hero-content">
+
+                    <div class="hero-label">
+
+                        <span class="live-dot"></span>
+
+                        SMART WATER MONITORING PLATFORM
+
+                    </div>
+
+
+                    <h1>
+
+                        Smarter Water.
+
+                        <span>Better Communities.</span>
+
+                    </h1>
+
+
+                    <p class="hero-description">
+
+                        Stay informed about water availability in your
+                        area. Monitor local conditions, explore community
+                        updates and report water-related issues.
+
+                    </p>
+
+
+                    <!-- HERO BUTTONS -->
+
+                    <div class="hero-buttons">
+
+                        <a href="#status" class="btn-primary">
+
+                            Explore Water Status
+
+                            <i data-lucide="arrow-right"></i>
+
+                        </a>
+
+
+                        <button
+                            type="button"
+                            class="btn-secondary"
+                            id="heroReportButton">
+
+                            <i data-lucide="flag"></i>
+
+                            Report Water Issue
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- TRUST INFORMATION -->
+
+                    <div class="hero-trust">
+
+                        <span class="trust-icon">
+                            <i data-lucide="shield-check"></i>
+                        </span>
+
+                        <span>
+                            Community-powered water awareness
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT HERO IMAGE -->
+
+                <div class="hero-visual">
+
+                    <div class="hero-image-wrapper">
+
+                        <img
+                            src="C:\Users\DELL\Downloads\CHASMA\assets\Industrial Water Plant Inspection.png"
+                            alt="CHASMA water infrastructure engineer monitoring a water storage facility"
+                            class="hero-image"
+                            loading="eager"
+                            fetchpriority="high"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             WATER STATUS
+        ================================== -->
+
+        <section class="section container" id="status">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">WATER OVERVIEW</span>
+
+                    <h2>Water Situation</h2>
+
+                    <p>
+                        Understand the reported water conditions.
+                    </p>
+
+                </div>
+
+
+                <span class="section-demo-badge">
+                    DEMO DATA
+                </span>
+
+            </div>
+
+
+            <div class="stats-grid">
+
+                <!-- AREAS MONITORED -->
+
+                <div class="stat-card">
+
+                    <div class="stat-card-icon blue">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+
+                    <span>Areas Monitored</span>
+
+                    <h3 id="totalAreas">04</h3>
+
+                    <small>Sample monitored areas</small>
+
+                </div>
+
+
+                <!-- WATER AVAILABLE -->
+
+                <div class="stat-card">
+
+                    <div class="stat-card-icon green">
+                        <i data-lucide="check-circle"></i>
+                    </div>
+
+                    <span>Water Available</span>
+
+                    <h3 id="availableAreas">02</h3>
+
+                    <small>Sample normal-status areas</small>
+
+                </div>
+
+
+                <!-- LOW SUPPLY -->
+
+                <div class="stat-card">
+
+                    <div class="stat-card-icon orange">
+                        <i data-lucide="activity"></i>
+                    </div>
+
+                    <span>Low Supply</span>
+
+                    <h3 id="lowSupply">01</h3>
+
+                    <small>Sample low-supply area</small>
+
+                </div>
+
+
+                <!-- SHORTAGE REPORTS -->
+
+                <div class="stat-card">
+
+                    <div class="stat-card-icon red">
+                        <i data-lucide="alert-triangle"></i>
+                    </div>
+
+                    <span>Shortage Reports</span>
+
+                    <h3 id="shortageAreas">01</h3>
+
+                    <small>Sample shortage report</small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+<!-- =================================
+     CHASMA AREA MONITORING
+================================== -->
+
+<section class="section area-monitoring" id="areas">
+
+    <div class="container">
+
+        <div class="section-heading area-heading">
+
+            <div>
+                <span class="eyebrow">LOCAL WATER MONITORING</span>
+
+                <h2>Water Status by Area</h2>
+
+                <p>
+                    Monitor water availability and community reports
+                    across different areas of Karachi.
+                </p>
+            </div>
+
+            <span class="section-demo-badge">
+                DEMO DATA
+            </span>
+
+        </div>
+
+        <!-- AREA FILTER SUMMARY -->
+
+        <div class="area-summary">
+
+            <div class="area-summary-item">
+                <span class="summary-indicator available-indicator"></span>
+                Available
+            </div>
+
+            <div class="area-summary-item">
+                <span class="summary-indicator low-indicator"></span>
+                Low Supply
+            </div>
+
+            <div class="area-summary-item">
+                <span class="summary-indicator shortage-indicator"></span>
+                Shortage
+            </div>
+
+        </div>
+
+        <!-- AREA CARDS -->
+
+        <div class="area-monitoring-grid" id="areaList">
+    <!-- JavaScript will render area cards here -->
+</div>
+
+        <!-- DISCLAIMER -->
+
+        <div class="disclaimer">
+
+            <i data-lucide="info"></i>
+
+            <span>
+                Area information is currently based on illustrative
+                demo records and does not represent verified live
+                water supply conditions.
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- =================================
+             ABOUT / HOW IT WORKS
+        ================================== -->
+
+        <section class="section about-section" id="about">
+
+            <div class="container">
+
+                <div class="center-heading">
+
+                    <span class="eyebrow">HOW IT WORKS</span>
+
+                    <h2>How CHASMA Works</h2>
+
+                    <p>
+                        Making water information easier to access for everyone.
+                    </p>
+
+                </div>
+
+
+                <div class="steps-grid">
+
+                    <!-- STEP 1 -->
+
+                    <div class="step-card">
+
+                        <div class="step-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+
+                        <h3>Select Your Area</h3>
+
+                        <p>
+                            Explore reported water conditions in your area.
+                        </p>
+
+                    </div>
+
+
+                    <!-- STEP 2 -->
+
+                    <div class="step-card">
+
+                        <div class="step-icon">
+                            <i data-lucide="send"></i>
+                        </div>
+
+                        <h3>Report an Issue</h3>
+
+                        <p>
+                            Share water shortage information with your community.
+                        </p>
+
+                    </div>
+
+
+                    <!-- STEP 3 -->
+
+                    <div class="step-card">
+
+                        <div class="step-icon">
+                            <i data-lucide="bell"></i>
+                        </div>
+
+                        <h3>Stay Updated</h3>
+
+                        <p>
+                            Access updates and verified community reports.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             CALL TO ACTION
+        ================================== -->
+
+        <section class="container cta-wrapper">
+
+            <div class="cta-section">
+
+                <span class="cta-eyebrow">
+                    YOUR COMMUNITY MATTERS
+                </span>
+
+
+                <h2>
+
+                    Help Your Community
+
+                    <br>
+
+                    Stay Informed.
+
+                </h2>
+
+
+                <p>
+                    Every useful report helps improve awareness
+                    about water availability.
+                </p>
+
+
+                <button
+                    type="button"
+                    class="btn-light"
+                    id="ctaReportButton">
+
+                    Report Water Issue
+
+                    <i data-lucide="arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-main">
+
+                <a href="#home" class="brand">
+
+                    <span class="brand-icon">
+                        <i data-lucide="droplets"></i>
+                    </span>
+
+                    <span class="brand-name">
+                        CHASMA<span>.</span>
+                    </span>
+
+                </a>
+
+
+                <p>
+                    Smart water information for informed communities.
+                </p>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <span>
+                    © 2026 CHASMA. All rights reserved.
+                </span>
+
+                <a href="#home">
+                    Back to top ↑
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =================================
+         REPORT MODAL
+    ================================== -->
+
+    <div
+        class="modal"
+        id="reportModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+        aria-hidden="true">
+
+        <div class="modal-content">
+
+
+            <button
+                type="button"
+                class="modal-close"
+                id="closeModal"
+                aria-label="Close report form">
+
+                <i data-lucide="x"></i>
+
+            </button>
+
+
+            <span class="eyebrow">
+                COMMUNITY REPORT
+            </span>
+
+
+            <h2 id="modalTitle">
+                Report Water Issue
+            </h2>
+
+
+            <p class="modal-description">
+                Share the water issue in your area.
+            </p>
+
+
+            <form id="reportForm">
+
+                <label for="area">
+                    Your Area
+                </label>
+
+
+                <select id="area" name="area" required>
+
+                    <option value="">
+                        Select your area
+                    </option>
+
+                    <option value="Gulshan-e-Iqbal">
+                        Gulshan-e-Iqbal
+                    </option>
+
+                    <option value="North Nazimabad">
+                        North Nazimabad
+                    </option>
+
+                    <option value="Korangi">
+                        Korangi
+                    </option>
+
+                    <option value="Clifton">
+                        Clifton
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+
+                <label for="issue">
+                    Issue Type
+                </label>
+
+
+                <select id="issue" name="issue" required>
+
+                    <option value="No water supply">
+                        No water supply
+                    </option>
+
+                    <option value="Low water pressure">
+                        Low water pressure
+                    </option>
+
+                    <option value="Unexpected supply interruption">
+                        Unexpected supply interruption
+                    </option>
+
+                    <option value="Water quality concern">
+                        Water quality concern
+                    </option>
+
+                </select>
+
+
+                <label for="details">
+                    Additional Details
+                </label>
+
+
+                <textarea
+                    id="details"
+                    name="details"
+                    placeholder="Describe the issue..."
+                    rows="4"
+                    maxlength="500"></textarea>
+
+
+                <button
+                    type="submit"
+                    class="btn-primary submit-button">
+
+                    Submit Report
+
+                    <i data-lucide="send"></i>
+
+                </button>
+
+            </form>
+
+
+            <div
+                id="formMessage"
+                class="form-message"
+                role="status"
+                aria-live="polite">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================== -->
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
